@@ -1,0 +1,254 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+    background: url("resorts.webp") no-repeat center center fixed;
+    background-size: cover;
+    scroll-behavior: smooth;
+  }
+  
+  /* Hero Section */
+  .hero {
+    height: 100vh;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 30px 20px;
+  }
+  
+  /* Logo and Title Container */
+  .logo-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  /* Logo Styling */
+  .logo {
+    width: 180px; /* BIGGER logo */
+    height: auto;
+    margin-bottom: 20px;
+    border-radius: 20px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.7);
+    animation: zoomIn 2s ease-in-out;
+  }
+  
+  /* Restaurant Name Styling */
+  .restaurant-name {
+    font-size: 4.5em;
+    font-weight: 900;
+    display: inline-block; /* Required for background-clip to work */
+    background: linear-gradient(90deg, #FFD700, #FF69B4, #00CED1, #ADFF2F, #FF4500);
+    background-size: 200% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 3px 3px 10px rgba(0, 0, 0, 0.5);
+    margin: 0;
+    animation: blink 2s infinite;
+  }
+  
+  /* Tagline Styling */
+  .tagline {
+    font-size: 1.8em;
+    color: #fff;
+    font-style: italic;
+    margin-top: 20px;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.4);
+    animation: fadeIn 3s ease-in-out;
+  }
+  
+  /* Animations */
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+  }
+  
+  @keyframes zoomIn {
+    from {
+      transform: scale(0.6);
+      opacity: 0;
+    }
+    to {
+      transform: scale(1);
+      opacity: 1;
+    }
+  }
+  
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  
+  /* Advertising Board */
+  .advertising-board {
+    background-color: rgba(255, 99, 71, 0.9);
+    padding: 30px;
+    text-align: center;
+    color: #fff;
+    font-size: 1.3em;
+    font-weight: bold;
+  }
+  
+  /* Menu Section */
+  #menu {
+    padding: 40px;
+    background: rgba(0, 0, 0, 0.7);
+    text-align: center;
+  }
+  
+  .menu-category {
+    margin: 30px 0;
+  }
+  
+  .main-course-heading {
+    font-size: 2.5em;
+    font-weight: 800;
+    background: linear-gradient(90deg, #ff4e50, #f9d423, #1e90ff, #32cd32, #ff69b4);
+    background-size: 300% auto;
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.4);
+    animation: rainbowSlide 5s linear infinite, floatLeftRight 2.5s ease-in-out infinite;
+    text-align: center;
+    margin-bottom: 30px;
+  }
+  
+  /* Gradient Color Movement */
+  @keyframes rainbowSlide {
+    0% { background-position: 0% center; }
+    100% { background-position: 100% center; }
+  }
+  
+  /* Soft Left-Right Floating Animation */
+  @keyframes floatLeftRight {
+    0%, 100% { transform: translateX(0); }
+    50% { transform: translateX(20px); }
+  }
+  
+  .menu-item {
+    display: inline-block;
+    margin: 15px;
+    background-color: rgba(255, 255, 255, 0.05);
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+    text-align: center;
+
+    margin: 30px 0;
+    
+
+  }
+  
+  .menu-item img {
+    width: 100%;
+    height: 130px;
+    object-fit: cover;
+    border-radius: 10px;
+  }
+  
+  .menu-item p {
+    margin-top: 10px;
+    font-size: 1.1em;
+  }
+  
+  /* Booking Form */
+  /* Style the form container */
+.booking-form {
+    max-width: 400px;
+    margin: auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+    font-family: 'Segoe UI', sans-serif;
+  }
+  
+  /* Style labels */
+  .booking-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #000;
+  }
+  
+  /* Style inputs */
+  .booking-form input[type="text"],
+  .booking-form input[type="tel"],
+  .booking-form input[type="datetime-local"],
+  .booking-form input[type="number"] {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    border: 2px solid #000; /* bold black border */
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    box-sizing: border-box;
+  }
+  
+  /* Style button */
+  .booking-form button {
+    width: 100%;
+    padding: 14px;
+    background: linear-gradient(to right, #ffc107, #ff9800);
+    color: #000;
+    font-size: 16px;
+    font-weight: bold;
+    border: 2px solid #000;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: 0.3s ease;
+  }
+  
+  .booking-form button:hover {
+    background: linear-gradient(to right, #ff9800, #ffc107);
+    transform: scale(1.05);
+  }
+  
+  /* Contact Section */
+  #contact {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    text-align: center;
+  }
+  
+  .social-links a {
+    color: #f9c74f;
+    text-decoration: none;
+    margin: 0 5px;
+  }
+  
+  .social-links a:hover {
+    color: #f94144;
+  }
+  
+  /* Section Headings Hover Effect */
+  section h2:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease-in-out;
+  }
+  
+  /* Advanced Selector Example */
+  .menu-item:nth-child(2n) {
+    border: 2px solid #f9844a;
+  }
+
+  .hero {
+    background: url("image11.png") no-repeat center center fixed;
+    background-size: cover;
+
+  }
